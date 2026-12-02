@@ -14,8 +14,8 @@ Custom Launcher Untuk HP dan TV Android dengan fitur IPTV Player, Jadwal Sholat,
 *Ram Minimum 2GB*
 
 ## Cara Pasang
-- **Unduh di laman ini:**
+- **Unduh di laman ini:** https://github.com/riieltime/Stars-Pro-Release
 - **Versi HP** Install langsung setelah download, jika ada peringatan dari Google Play Protect, abaikan lanjut instalasi
 - **Versi TV**
  - Unduh via Browser TV (Jika ada) Install, done.
- - Install lewat adb
+ - Unduh via Browser HP, kirim file stars-pro.apk menggunakan aplikasi send to file atau aplikasi sejenis
