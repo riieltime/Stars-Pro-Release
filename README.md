@@ -107,4 +107,11 @@ Kotlin, Jetpack Compose (Material 3), Room, DataStore, OkHttp dan Retrofit, Medi
 
 Menemukan masalah atau punya saran? Buka tab **Issues** di repositori ini dan sertakan versi aplikasi (lihat di **Kustomisasi > Tentang aplikasi**), jenis perangkat, serta tangkapan layar bila ada.
 
-<!-- Tambahkan bagian "Lisensi" di sini bila diperlukan. -->
+## ©️ Hak cipta dan ketentuan
+Hak Cipta © 2026 Riielt. Stars Pro gratis dipakai, tetapi **dilarang dijual atau diunggah ulang untuk keuntungan**, dan dilarang dibongkar, diubah, atau dibungkus ulang lalu disebarkan sebagai karya sendiri.
+
+Unduhan resmi hanya dari halaman rilis ini.
+
+Stars Pro tidak berafiliasi dengan penyedia siaran dan data olahraga mana pun.
+
+[Baca ketentuan lengkap](LICENSE.md)
