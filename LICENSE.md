@@ -51,4 +51,4 @@ Lisensi ini tunduk pada hukum Republik Indonesia.
 
 ## 10. Kontak
 
-Pertanyaan tentang lisensi atau permintaan izin khusus: **[KONTAK PEMILIK, misalnya email atau tautan Issues]**.
+Pertanyaan tentang lisensi atau permintaan izin khusus: **augustan58@gmail.com**.
