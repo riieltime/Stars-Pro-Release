@@ -1,6 +1,6 @@
 # Lisensi Penggunaan Stars Pro
 
-**Hak Cipta © 2026 [NAMA PEMILIK HAK CIPTA]. Seluruh hak dilindungi.**
+**Hak Cipta © 2026 Riielt. Seluruh hak dilindungi.**
 
 Lisensi ini berlaku untuk berkas aplikasi (APK) **Stars Pro** dan dokumentasi yang dibagikan di repositori ini. Kode sumber Stars Pro **tidak dipublikasikan** dan tidak dilisensikan melalui repositori ini. Dengan mengunduh, memasang, atau menggunakan Stars Pro, Anda dianggap menyetujui ketentuan di bawah. Jika tidak setuju, jangan pasang atau gunakan aplikasi ini.
 
